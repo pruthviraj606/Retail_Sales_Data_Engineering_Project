@@ -105,3 +105,21 @@ Completed the Bronze, Silver, and Gold transformations in Databricks and importe
 ## Author
 
 Data Engineering Fresher
+
+## Project Workflow
+
+The project follows the Medallion Architecture:
+
+1. **AWS S3 – Raw Layer:** Stored the original Superstore sales CSV dataset.
+2. **Python & Boto3:** Connected to AWS S3 and read the dataset.
+3. **Bronze Layer:** Loaded the raw sales data into a Databricks Delta table.
+4. **Silver Layer:** Cleaned the data, corrected data types, and standardized column names.
+5. **Gold Layer:** Created five analytical tables:
+   - Sales by Region
+   - Sales by Category
+   - Monthly Sales
+   - Sales by Sub-Category
+   - Top 10 Products by Sales
+6. **PostgreSQL:** Imported the Gold-layer CSV exports and verified the analytical tables using SQL.
+
+**Note:** Dataset upload to Databricks and Gold-layer export/import to PostgreSQL were performed manually. Automation is a future enhancement.
