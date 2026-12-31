@@ -123,3 +123,24 @@ The project follows the Medallion Architecture:
 6. **PostgreSQL:** Imported the Gold-layer CSV exports and verified the analytical tables using SQL.
 
 **Note:** Dataset upload to Databricks and Gold-layer export/import to PostgreSQL were performed manually. Automation is a future enhancement.
+
+
+## Project Screenshots
+
+### AWS S3 Bucket
+![AWS S3 Bucket](screenshots/aws_s3_bucket.png)
+
+### Bronze Layer
+![Bronze Layer](screenshots/bronze_layer.png)
+
+### Silver Layer
+![Silver Layer](screenshots/silver_layer.png)
+
+### Gold Layer
+![Gold Layer](screenshots/gold_layer.png)
+
+### PostgreSQL Tables
+![PostgreSQL Tables](screenshots/postgresql_tables.png)
+
+### PostgreSQL Output
+![PostgreSQL Output](screenshots/postgresql_output.png)
